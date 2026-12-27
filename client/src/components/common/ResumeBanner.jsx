@@ -21,7 +21,7 @@ export default function ResumeBanner({ resume, onRefresh }) {
           <span className="text-amber-700">
             No resume detected in{' '}
             <code className="bg-amber-100/80 px-1.5 py-0.5 rounded text-amber-900 font-mono text-[11px]">
-              resume/
+              server/resume/
             </code>{' '}
             folder.
           </span>
