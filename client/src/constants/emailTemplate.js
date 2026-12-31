@@ -6,12 +6,13 @@ export const DEFAULT_EMAIL_BODY = `<p style="margin:0 0 12px 0; color:#1d1d1f;">
 
 <p style="margin:0 0 6px 0; font-weight:600; color:#1d1d1f;">Live work</p>
 <ul style="list-style-type:disc; margin:0 0 16px 0; padding-left:18px; line-height:1.7;">
-  <li style="margin-bottom:4px;"><a href="https://manadrivers.com" target="_blank" style="color:#007aff; text-decoration:none; font-weight:500;">manadrivers.com</a></li>
   <li style="margin-bottom:4px;"><a href="https://inisio.in" target="_blank" style="color:#007aff; text-decoration:none; font-weight:500;">inisio.in</a></li>
+  <li style="margin-bottom:4px;"><a href="https://prosyncglobal.com" target="_blank" style="color:#007aff; text-decoration:none; font-weight:500;">prosyncglobal.com</a></li>
   <li style="margin-bottom:4px;"><a href="https://prosyncindia.com" target="_blank" style="color:#007aff; text-decoration:none; font-weight:500;">prosyncindia.com</a></li>
   <li style="margin-bottom:4px;"><a href="https://urbanico.vercel.app" target="_blank" style="color:#007aff; text-decoration:none; font-weight:500;">urbanico.vercel.app</a></li>
-  <li style="margin-bottom:4px;"><a href="https://husoro.com" target="_blank" style="color:#007aff; text-decoration:none; font-weight:500;">husoro.com</a></li>
   <li style="margin-bottom:4px;"><a href="https://rvmcarrybags.com" target="_blank" style="color:#007aff; text-decoration:none; font-weight:500;">rvmcarrybags.com</a></li>
+  <li style="margin-bottom:4px;"><a href="https://husoro.com" target="_blank" style="color:#007aff; text-decoration:none; font-weight:500;">husoro.com</a></li>
+  <li style="margin-bottom:4px;"><a href="https://manadrivers.com" target="_blank" style="color:#007aff; text-decoration:none; font-weight:500;">manadrivers.com</a></li>
 </ul>
 
 <p style="margin:0 0 6px 0; font-weight:600; color:#1d1d1f;">Portfolio</p>
@@ -42,12 +43,13 @@ export const DEFAULT_WHATSAPP_MESSAGE = `Hi Team,
 I'm *Suraj Nyavanandi*, a Full Stack Developer with experience in *MERN* (*MongoDB*, *Express*, *React*, *Node.js*), *Angular* & *NestJS*. Applying for the full-time role.
 
 *Live work:*
-• manadrivers.com
 • inisio.in
+• prosyncglobal.com
 • prosyncindia.com
 • urbanico.vercel.app
-• husoro.com
 • rvmcarrybags.com
+• husoro.com
+• manadrivers.com
 
 *Portfolio:* portfolio.virattom.com
 *GitHub:* github.com/SurajNyavanandi
